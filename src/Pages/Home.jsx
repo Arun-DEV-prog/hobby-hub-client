@@ -1,11 +1,15 @@
 import React from 'react'
 import FeaturedGroups from '../components/FeaturedGroups'
+import WhyJoin from '../components/WhyJoin'
+import CommunityHighlight from '../components/CommunityHighlight'
 
 const Home = () => {
   return (
     <div>
-        <h1>Fetured Group Section</h1>
+      
         <FeaturedGroups />
+        <WhyJoin />
+        <CommunityHighlight />
     </div>
   )
 }
