@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "🎨 Art Explorers",
+    "description": "Unleash your creativity with weekly art challenges.",
+    "image": "https://i.ibb.co/HTGyp9f/art-group.jpg",
+    "status": "ongoing"
+  },
+  {
+    "id": 2,
+    "name": "🎮 Game Dev Gurus",
+    "description": "Design and build indie games together.",
+    "image": "https://i.ibb.co/QY4Fj04/game-group.jpg",
+    "status": "ongoing"
+  },
+  {
+    "id": 3,
+    "name": "📸 Shutter Squad",
+    "description": "Join photography walks and share your best shots.",
+    "image": "https://i.ibb.co/xFzF3yn/photo-group.jpg",
+    "status": "ongoing"
+  },
+  {
+    "id": 4,
+    "name": "🎵 Music Makers",
+    "description": "Jam, record, and produce tunes with fellow musicians.",
+    "image": "https://i.ibb.co/0y5md3j/music-group.jpg",
+    "status": "ongoing"
+  },
+  {
+    "id": 5,
+    "name": "🧶 Crafty Hands",
+    "description": "DIY, crochet, and create with local makers.",
+    "image": "https://i.ibb.co/qFzhx4B/craft-group.jpg",
+    "status": "ongoing"
+  },
+  {
+    "id": 6,
+    "name": "📚 Book Bingers",
+    "description": "Monthly book club with live discussions.",
+    "image": "https://i.ibb.co/zRmfSzW/book-group.jpg",
+    "status": "ongoing"
+  }
+]
