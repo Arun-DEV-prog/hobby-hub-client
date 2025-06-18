@@ -25,8 +25,8 @@ const Navber = () => {
       <NavLink to='/' className={({ isActive, isPending }) =>
     isPending ? "pending" : isActive ? "active" : ""
   }> <li ><a href="#">Home</a></li></NavLink>
-      <li><a href="#">All Groups</a></li>
-      <li><a href="#">Create Group</a></li>
+      <NavLink to='/allgroups'> <li><a href="#">All Groups</a></li></NavLink>
+        { user &&  <NavLink to='/creatgroup'>  <li><p>Create Group</p></li></NavLink>}
       <li><a href="#">My Groups</a></li>
     </>
   );

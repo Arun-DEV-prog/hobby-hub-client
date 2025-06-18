@@ -3,6 +3,8 @@ import MainLayout from "../layouts/MainLayout";
 import Login from "../Pages/Login";
 import HomeLayout from "../layouts/HomeLayout";
 import Register from "../Pages/Register";
+import CreateGroup from "../Pages/CreateGroup";
+import Allgroups from "../Pages/Allgroups";
 
 const router=createBrowserRouter([
   {
@@ -19,6 +21,14 @@ const router=createBrowserRouter([
       },{
         path:'/register',
         Component:Register
+      },
+      {
+        path:'/creatgroup',
+        Component:CreateGroup
+      },
+      {
+        path:'/allgroups',
+        Component:Allgroups
       }
      ]
   }
