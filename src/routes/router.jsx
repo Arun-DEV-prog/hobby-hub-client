@@ -10,6 +10,9 @@ import GroupDetails from "../Pages/GroupDetails";
 import MyGroups from "../Pages/MyGroups";
 import Updategroups from "../Pages/Updategroups";
 import PrivateRoutes from "../context/PrivateRoutes";
+import Root2 from "../layouts/Root2";
+import { Component } from "react";
+import Error from "../components/Error";
 
 const router=createBrowserRouter([
   {
@@ -58,6 +61,14 @@ const router=createBrowserRouter([
         Component:Updategroups
       }
      ]
+  },{
+    element:<Root2></Root2>,
+    children:[
+      {path:'/*',
+        Component:Error
+      },
+      
+    ]
   }
 ])
 
