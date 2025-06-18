@@ -67,7 +67,7 @@ const MyGroups = () => {
                 <td>{group.maxMembers}</td>
                 <td>{new Date(group.startDate).toLocaleDateString()}</td>
                 <td className="space-x-2">
-                  <button onClick={()=>handleUpdate(group._id)} className="btn btn-xs btn-warning"><Link to='/creatgroup'>Update</Link></button>
+                  <button className="btn btn-xs btn-warning"><Link to={`/updategroup/${group._id}`}>Update</Link></button>
                   <button onClick={() => handleDelete(group._id)} className="btn btn-xs btn-error">Delete</button>
                 </td>
               </tr>

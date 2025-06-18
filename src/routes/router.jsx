@@ -8,6 +8,7 @@ import Allgroups from "../Pages/Allgroups";
 import Loading from "../components/Loading";
 import GroupDetails from "../Pages/GroupDetails";
 import MyGroups from "../Pages/MyGroups";
+import Updategroups from "../Pages/Updategroups";
 
 const router=createBrowserRouter([
   {
@@ -43,6 +44,11 @@ const router=createBrowserRouter([
       {
         path:'/mygroup',
         Component:MyGroups
+      },
+      {
+        path:'/updategroup/:id',
+        loader:({params})=>fetch(`http://localhost:3000/allgroups/${params.id}`),
+        Component:Updategroups
       }
      ]
   }
