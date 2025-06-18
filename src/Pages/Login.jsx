@@ -41,7 +41,7 @@ const Login = () => {
   <input type="email" className="input dark:bg-black dark:border-base-300  dark:placeholder:text-white" placeholder="Enter Email" name='email' />
 
   <label className="label text-black dark:text-white">Password</label>
-  <input type="password" name='password' className="input  dark:bg-black dark:border-base-300 dark:placeholder:text-black" placeholder="Enter Password" />
+  <input type="password" name='password' className="input  dark:bg-black dark:border-base-300 dark:placeholder:text-white" placeholder="Enter Password" />
 
   <button className="btn btn-neutral mt-4 dark:bg-green-400">Login</button>
    <p className="font-bold text-center mt-2">
