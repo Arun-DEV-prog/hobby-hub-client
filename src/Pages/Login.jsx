@@ -1,10 +1,13 @@
 import React, { use, useContext } from 'react'
 import { AuthContext } from '../context/AuthProvider';
 import { toast } from 'react-toastify';
-import { Link } from 'react-router';
+import { Link, useLocation, useNavigate } from 'react-router';
 
 const Login = () => {
    const notify = () => toast('✅ Login Successfully');
+   const navigate=useNavigate();
+   const location=useLocation();
+   const from=location.state?.from?.pathname || '/allgroups'
   const {signIn,googleLogin}=use(AuthContext)
     const handleLoginForm=(e)=>{
          e.preventDefault();
@@ -15,6 +18,7 @@ const Login = () => {
         signIn(userData.email,userData.password)
         .then((result)=>{
            notify();
+           navigate(from,{replace:true});
         })
         .catch((error)=>{
             toast.error('❌ Login failed. Please try again.');
@@ -27,6 +31,7 @@ const Login = () => {
        googleLogin()
        .then((r)=>{
          notify();
+          navigate(from,{replace:true});
        })
        .catch((e)=>{
          toast.error('❌ Login failed. Please try again.');

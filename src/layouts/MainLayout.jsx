@@ -4,6 +4,7 @@ import Hero from '../components/Hero'
 import Home from '../Pages/Home'
 import { Outlet } from 'react-router'
 import Loading from '../components/Loading'
+import Footer from '../components/Footer'
 
 const MainLayout = () => {
  
@@ -15,6 +16,8 @@ const MainLayout = () => {
           <div className=' min-h-screen'>
              <Outlet /> 
           </div>
+
+          <Footer/>
            
    
     </div>

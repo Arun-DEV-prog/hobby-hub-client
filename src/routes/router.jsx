@@ -9,6 +9,7 @@ import Loading from "../components/Loading";
 import GroupDetails from "../Pages/GroupDetails";
 import MyGroups from "../Pages/MyGroups";
 import Updategroups from "../Pages/Updategroups";
+import PrivateRoutes from "../context/PrivateRoutes";
 
 const router=createBrowserRouter([
   {
@@ -28,7 +29,9 @@ const router=createBrowserRouter([
       },
       {
         path:'/creatgroup',
-        Component:CreateGroup
+        element:<PrivateRoutes>
+              <CreateGroup />
+        </PrivateRoutes>
       },
       {
         path:'/allgroups',
@@ -39,11 +42,15 @@ const router=createBrowserRouter([
       {
         path:'/allgroups/:id',
         loader:()=>fetch("http://localhost:3000/allgroups"),
-        Component:GroupDetails
+        element:<PrivateRoutes>
+             <GroupDetails />
+        </PrivateRoutes>
       },
       {
         path:'/mygroup',
-        Component:MyGroups
+        element:<PrivateRoutes>
+             <MyGroups />
+        </PrivateRoutes>
       },
       {
         path:'/updategroup/:id',
