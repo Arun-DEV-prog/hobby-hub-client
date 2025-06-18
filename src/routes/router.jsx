@@ -5,6 +5,9 @@ import HomeLayout from "../layouts/HomeLayout";
 import Register from "../Pages/Register";
 import CreateGroup from "../Pages/CreateGroup";
 import Allgroups from "../Pages/Allgroups";
+import Loading from "../components/Loading";
+import GroupDetails from "../Pages/GroupDetails";
+import MyGroups from "../Pages/MyGroups";
 
 const router=createBrowserRouter([
   {
@@ -28,7 +31,18 @@ const router=createBrowserRouter([
       },
       {
         path:'/allgroups',
+        loader:()=>fetch("http://localhost:3000/allgroups"),
+        hydrateFallbackElement:Loading,
         Component:Allgroups
+      },
+      {
+        path:'/allgroups/:id',
+        loader:()=>fetch("http://localhost:3000/allgroups"),
+        Component:GroupDetails
+      },
+      {
+        path:'/mygroup',
+        Component:MyGroups
       }
      ]
   }

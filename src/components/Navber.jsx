@@ -27,7 +27,7 @@ const Navber = () => {
   }> <li ><a href="#">Home</a></li></NavLink>
       <NavLink to='/allgroups'> <li><a href="#">All Groups</a></li></NavLink>
         { user &&  <NavLink to='/creatgroup'>  <li><p>Create Group</p></li></NavLink>}
-      <li><a href="#">My Groups</a></li>
+     <NavLink to='/mygroup'>  <li><a href="#">My Groups</a></li></NavLink>
     </>
   );
 
