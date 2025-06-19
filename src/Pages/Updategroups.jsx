@@ -16,7 +16,7 @@ const Updategroups = () => {
      };
  
      try {
-       const res = await fetch(`http://localhost:3000/allgroups/${_id}`, {
+       const res = await fetch(`https://hobbyhub-server-lovat.vercel.app/allgroups/${_id}`, {
          method: 'PUT',
          headers: { 'Content-Type': 'application/json' },
          body: JSON.stringify(groupData),

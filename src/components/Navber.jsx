@@ -16,7 +16,7 @@ const Navber = () => {
   const handleLogOut = () => {
     logOut()
       .then(() => notify())
-      .catch((e) => console.log(e));
+      .catch((e) =>  e);
   };
 
   const links = (

@@ -38,13 +38,14 @@ const router=createBrowserRouter([
       },
       {
         path:'/allgroups',
-        loader:()=>fetch("http://localhost:3000/allgroups"),
+        loader:()=>fetch("https://hobbyhub-server-lovat.vercel.app/allgroups"),
         hydrateFallbackElement:Loading,
         Component:Allgroups
       },
       {
         path:'/allgroups/:id',
-        loader:()=>fetch("http://localhost:3000/allgroups"),
+        hydrateFallbackElement:Loading,
+        loader:()=>fetch("https://hobbyhub-server-lovat.vercel.app/allgroups"),
         element:<PrivateRoutes>
              <GroupDetails />
         </PrivateRoutes>
@@ -57,7 +58,8 @@ const router=createBrowserRouter([
       },
       {
         path:'/updategroup/:id',
-        loader:({params})=>fetch(`http://localhost:3000/allgroups/${params.id}`),
+        hydrateFallbackElement:Loading ,
+        loader:({params})=>fetch(`https://hobbyhub-server-lovat.vercel.app/allgroups/${params.id}`),
         Component:Updategroups
       }
      ]
