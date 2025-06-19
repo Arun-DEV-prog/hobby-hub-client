@@ -5,8 +5,10 @@ import Home from '../Pages/Home'
 import { Outlet } from 'react-router'
 import Loading from '../components/Loading'
 import Footer from '../components/Footer'
+import { useNavigation } from 'react-router'
 
 const MainLayout = () => {
+  const{state}=useNavigation()
  
   return (
     <div className=' h-full bg-white text-black dark:bg-gray-900 dark:text-white transition-colors duration-300'>
@@ -14,7 +16,7 @@ const MainLayout = () => {
        
 
           <div className=' min-h-screen'>
-             <Outlet /> 
+           { state =='loading'? <Loading/> :   <Outlet /> }
           </div>
 
           <Footer/>
